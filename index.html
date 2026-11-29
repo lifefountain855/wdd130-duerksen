@@ -2,10 +2,40 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css"> <!-- ../styles.css for subpages, replace image src './' with '../' -->
     <title>Zachary Duerksen's WDD130 Site</title>
 </head>
 <body>
-    <h1>Zachary Duerksen</h1>
+    <header>
+        <div id="brand-banner">
+            <img src="images/logo.jpg">
+            <p>REXBURG DISC GOLF GUIDE</p>
+        </div>
+        <nav>
+            <a href="./index.html">HOME</a>
+            <a href="./subpages/nature-park.html">NATURE PARK</a>
+            <a href="./subpages/beaverdick-park.html">BEAVERDICK PARK</a>
+        </nav>
+    </header>
+    <main>
+        <div id="hero" class="flex flex-col">
+            <h1>WELCOME TO REXBURG DISC GOLF</h1>
+            <img src="./images/banner.jpg">
+            <p>intro</p>
+        </div>
+        <div class="flex flex-row">
+            <div class="card">
+                <h2>NATURE PARK COURSE</h2>
+                <img src="">
+            </div>
+            <div class="card">
+                <h2>BEAVERDICK PARK COURSE</h2>
+                <img src="">
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Thanks for visiting the Rexburg Disc Golf Guide site!</p>
+    </footer>
 </body>
 </html>
