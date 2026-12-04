@@ -3,4 +3,114 @@
     --color-secondary:#A1BC8A;
     --accent-1:#F5F3EA;
     --accent-2:#292D2B;
+    --font-heading:"Georgia", serif;
+    --font-body:"Times New Roman",serif;
+
+}
+
+body{
+    font-family: var(--font-body);
+    max-width: 850px;
+    margin: 0px auto;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: var(--font-heading);
+    color:var(--color-primary);
+}
+
+.heading{
+    font-family: var(--font-heading);
+
+}
+
+header{
+    display:flex;
+    flex-direction: column;
+}
+#brand-banner{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: var(--color-secondary);
+    margin-bottom: 20px;
+}
+#brand-banner p{
+    font-size:2.5rem;
+    color:var(--color-primary);
+}
+.logo{
+    width:90px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    border: 1px black solid;
+}
+nav a{
+    padding:25px;
+    background-color: #fff;
+    color:var(--accent-2);
+    text-decoration: none;
+    min-width:200px;
+    text-align: center;
+}
+nav a:hover{
+    background-color:var(--accent-2);
+    color:var(--accent-1);
+}
+#hero {
+    display:flex;
+    flex-direction: column;
+    padding: 5px;
+    align-items: center;
+    background-color: var(--accent-1);
+    margin: 20px 0;
+}
+#hero img{
+    aspect-ratio: 20/8;
+    object-fit: cover;
+    object-position: center;
+}
+.card-parent{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+}
+.card{
+    border:var(--accent-2) 1px solid;
+    padding:20px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+}
+.card:hover{
+    background-color: var(--color-primary);
+}
+.card:hover h2{
+    color:var(--accent-1); 
+}
+.card img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.flex{
+    display:flex;
+}
+.flex-col{
+    flex-direction: column;
+}
+
+
+footer{
+    margin-top: 80px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-secondary);
 }
