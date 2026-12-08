@@ -24,11 +24,11 @@ Paragraph Font: `Times New Roman`
 ### Wireframes
 home wireframe:
 
-![wireframe home](home-wireframe.png)
+![wireframe home](images/home-wireframe.png)
 
 child wireframe:
 
-![wireframe child](child-wireframe.png)
+![wireframe child](images/child-wireframe.png)
 
 ---
 *see full details in `./site-plan.docx`*
