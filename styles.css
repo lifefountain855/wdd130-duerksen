@@ -114,3 +114,23 @@ footer{
     align-items: center;
     background-color: var(--color-secondary);
 }
+
+/* Child CSS */
+
+section {
+    border: 3px solid #292D2B;
+    margin: 20px 0px;
+    padding: 20px;
+    display: flex;
+}
+
+section img {
+    border: 2px solid #292D2B;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+}
+
+section div {
+    margin: 30px;
+}
